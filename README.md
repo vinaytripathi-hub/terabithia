@@ -2,7 +2,7 @@
 
 A plain-language guide for parents on IEPs and 504 plans: getting a plan, each year with the plan, changing schools, tests, applying to college, and turning 18.
 
-Read it here: https://vinaytripathi-hub.github.io/iep-504-guide/
+Read it here: https://vinaytripathi-hub.github.io/terabithia/
 
 - General information, not legal advice.
 - Every answer shows its sources and the date they were checked.
