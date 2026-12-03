@@ -1,4 +1,4 @@
-# IEP and 504 Plain Answers
+# Terabithia: IEP and 504 plain answers
 
 A plain-language guide for parents on IEPs and 504 plans: getting a plan, each year with the plan, changing schools, tests, applying to college, and turning 18.
 

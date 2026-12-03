@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IEP and 504 Plain Answers</title>
+<title>Terabithia: IEP and 504 plain answers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,6 +45,7 @@ li{margin:.4rem 0}
 .bar-in{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;padding-top:.6rem;padding-bottom:.6rem}
 .bar h1{flex:1 1 12rem}
 .bar h1 a{color:inherit;text-decoration:none}
+.sub{font-family:var(--body);font-weight:400;font-size:.85rem;display:block}
 .proto{font-family:var(--body);font-weight:400;font-size:.75rem;color:var(--muted);display:block}
 .controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .controls label{font-size:.8rem;color:var(--muted)}
@@ -135,7 +136,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;font-si
 </head>
 <body data-state="us">
 <header class="bar"><div class="bar-in">
-  <h1><a href="#start">IEP and 504 Plain Answers</a><span class="proto">Prototype. 71 answers. Built 2 Dec 2026.</span></h1>
+  <h1><a href="#start">Terabithia</a><span class="sub">IEP and 504 plain answers</span><span class="proto">Prototype. 71 answers. Built 2 Dec 2026.</span></h1>
   <div class="controls">
     <label for="state-select">State</label>
     <select id="state-select"><option value="us">All states (federal rules)</option><option value="ca">California</option></select>
@@ -1415,7 +1416,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;font-si
   var links = document.querySelectorAll('.share-link');
   for(var s=0;s<links.length;s++) links[s].addEventListener('click', function(){
     var sec = this.closest('.view'), url = linkTo(this.getAttribute('data-slug'));
-    var title = this.getAttribute('data-slug') === 'start' ? 'IEP and 504 Plain Answers: plain answers for parents, with the source under each one.' : sec.querySelector('h2').textContent;
+    var title = this.getAttribute('data-slug') === 'start' ? 'Terabithia: IEP and 504 plain answers for parents, with the source under each one.' : sec.querySelector('h2').textContent;
     put(title + '\n' + url, sec.querySelector('.share-row .copy-msg'), 'Link copied. Paste it into a message.', 'Copying is blocked here. The link is: ' + url);
   });
   var texts = document.querySelectorAll('.share-text');
@@ -1423,7 +1424,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;font-si
     var sec = this.closest('.view'), out = [sec.querySelector('h2').textContent, '', sec.querySelector('.short').textContent, ''];
     var items = sec.querySelectorAll('.now li'); for(var k=0;k<items.length;k++) out.push('- ' + items[k].textContent);
     var back = linkTo(this.getAttribute('data-slug'));
-    out.push('', 'What to ask: ' + sec.querySelector('.ask p').textContent, '', 'Information, not legal advice. ' + (back ? 'Sources and dates: ' + back : 'From IEP and 504 Plain Answers, built 2 Dec 2026.'));
+    out.push('', 'What to ask: ' + sec.querySelector('.ask p').textContent, '', 'Information, not legal advice. ' + (back ? 'Sources and dates: ' + back : 'From Terabithia: IEP and 504 plain answers, built 2 Dec 2026.'));
     put(out.join('\n'), sec.querySelector('.share-row .copy-msg'), 'Answer copied. Paste it into a message.', 'Copying is blocked here. Press and hold the answer to select it.');
   });
 })();
@@ -1442,7 +1443,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;font-si
   function store(){ try{ localStorage.setItem(KEY, JSON.stringify(mem)); canStore = true; }catch(err){ canStore = false; } }
   function asText(){
     var rows = mem.entries.slice().sort(function(a,b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
-    var out = ['My record', 'Kept by me on my own phone. From IEP and 504 Plain Answers.', ''];
+    var out = ['My record', 'Kept by me on my own phone. From Terabithia: IEP and 504 plain answers.', ''];
     for(var i=0;i<rows.length;i++){ out.push(nice(rows[i].date) + ': ' + typeOf(rows[i].type).label + (rows[i].note ? ' Note: ' + rows[i].note : '')); }
     return out.join('\n');
   }
